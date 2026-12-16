@@ -24,6 +24,3 @@ Product-X/
 
 ## Common technology
 HTML5, CSS3, JavaScript (no framework), Git/GitHub, GitHub Pages.
-
-## Suggested commit flow
-One commit per stage per product, e.g. `docs(A): ideation`, `docs(A): PRD and requirements`, `design(A): wireframes`, `feat(A): ...`, `test(A): cases and results`, `docs(A): deployment`.
