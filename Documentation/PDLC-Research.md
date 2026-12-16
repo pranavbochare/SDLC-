@@ -1,8 +1,5 @@
 # Product Development Life Cycle (PDLC): Research Notes
 
-Task 2, Fracaso Smart Tech Pvt. Ltd. onboarding.
-This document answers the four fundamental questions (WHAT, WHY, HOW, WHEN) and ties each answer to the four products built in this repository.
-
 > PDLC is the whole journey of a product: *"Is this worth building?"* → *"What exactly should it do?"* → *"Build it"* → *"Prove it works"* → *"Ship it"* → *"Keep it alive and better."*
 > It is broader than the SDLC (Software Development Life Cycle), which mostly covers the build-and-test middle. PDLC also includes the opening questions (problem, users, value) and the closing ones (adoption, feedback, retirement).
 
@@ -23,13 +20,10 @@ The **Product Development Life Cycle** is a structured sequence of stages that t
 | 7 | **Deployment** | How do users get it? | Live URL or release package, deployment guide, rollback plan |
 | 8 | **Maintenance & Improvement** | What broke, what do users want next? | Bug fixes, feedback log, roadmap |
 
-Two distinctions matter for the interviews and reviews:
+Two distinctions matter while building the product
 
 * **Verification** = "Did we build the product *right*?" (code matches the requirements; done mostly in stage 6).
 * **Validation** = "Did we build the *right* product?" (it solves the user's problem; checked at stages 1, 2 and 6).
-
-### The stages are not a strict waterfall
-The numbered list is the *logical* order. In practice a team iterates: findings in testing go back to development, usability findings go back to design, and feedback in maintenance becomes the next cycle's ideation. This repository follows a **lightweight iterative flow**: each product passes through every stage in order, with feedback loops recorded in its `Challenges-and-Improvements.md`.
 
 ---
 
@@ -84,23 +78,4 @@ The rule of thumb is a **quality gate** between stages: a stage *starts* when it
 | **7. Deployment** | Testing sign-off | Lead approves release; dry run in staging | Live URL behaves like the tested build (smoke test) | Product is reachable, deployment doc is verified by following it, rollback tested |
 | **8. Maintenance** | Product is live | Periodic triage of bugs and feedback | Fixes verified by regression tests | Ongoing; each release repeats stages 2-7 in miniature; the cycle ends at retirement |
 
-### Review vs. validation (short version)
-* **Review** = humans reading the artifact for quality (documents, designs, code).
-* **Validation** = checking the artifact against its *source of truth* (requirements, user need) or by running it.
-
-### Time proportions (rough guide used in the plans of this repository)
-Ideation 5%, Requirements 10-15%, Planning 5%, UI/UX 10-15%, Development 30-35%, Testing 20-25%, Deployment 5%, Maintenance ongoing. The exact plan per product is in each product's `Documentation/03-Planning.md`.
-
 ---
-
-## 5. How this repository applies the PDLC
-
-* One folder per product, each with `Documentation`, `Requirements`, `UI-UX`, `Source-Code`, `Testing`, `Deployment`.
-* The eight stages map to folders: Ideation & Planning → `Documentation`; Requirement Analysis → `Requirements`; UI/UX → `UI-UX`; Development → `Source-Code`; Testing → `Testing`; Deployment → `Deployment`; Maintenance → `Documentation/Challenges-and-Improvements.md`.
-* The suggested Git workflow (one commit or pull request per stage) is in the root `README.md`.
-
-## References (general industry practice)
-* ISTQB Foundation Level syllabus: verification vs. validation, test levels and test design techniques.
-* IEEE 830 / ISO/IEC/IEEE 29148: guidance on requirement statements.
-* Nielsen Norman Group, "10 Usability Heuristics": basis of the usability reviews.
-* WCAG 2.2 (W3C): basis of the accessibility non-functional requirements.
