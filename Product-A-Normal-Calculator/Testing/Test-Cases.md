@@ -42,5 +42,3 @@
 | A-U03 | Open on a 320 px phone screen | No horizontal scroll, buttons tappable | Pending |
 | A-U04 | Screen reader reads result | Result announced after "=" | Pending |
 | A-U05 | Contrast check of all text | ≥ 4.5:1 | Pending |
-
-**Test result template:** Date, tester, browser, build/commit, pass count, fail count, defects raised (ID, severity, steps), retest status. *(Fill the "Actual / Status" columns with real results when you run each test.)*

@@ -1,7 +1,5 @@
 # Normal Calculator
 
-Part of Fracaso Smart Tech Task 2 (PDLC). Each PDLC stage maps to a file:
-
 | Stage | File |
 |---|---|
 | 1. Ideation | [Documentation/01-Ideation.md](Documentation/01-Ideation.md) |

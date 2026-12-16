@@ -11,6 +11,3 @@
 | 2-3 | Development | M3: All Must features working |
 | 4 | Testing | M4: All Must test cases pass |
 | 5 | Deployment + docs | M5: Live URL, documentation complete |
-
-* **Task breakdown:** (1) repo setup, (2) calculation engine, (3) HTML keypad, (4) CSS styling, (5) UI glue and keyboard, (6) tests, (7) deployment, (8) docs.
-* **Risks:** floating-point errors → round to 12 digits; unusual key sequences → state-machine design plus tests; small screens → responsive grid.
