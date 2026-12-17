@@ -1,7 +1,73 @@
-# Scientific Calculator: Stage 8: Maintenance and Improvement (Challenges and Improvements)
+# Online Examination Scientific Calculator: Stage 8: Maintenance and Improvement (Challenges and Improvements)
 
-* **Challenges faced:** precedence and associativity (power is right-associative; unary minus binds looser than power); floating-point trig noise; undefined values (tan 90°); ambiguous syntax (`2e3`, implicit multiplication); keeping function-name buttons and backspace consistent.
-* **How solved:** recursive-descent grammar with one level per precedence; snap values < 1e-12 to 0 and round to 12 digits; explicit cos-threshold check for tan; documented parsing rules; backspace removes whole function tokens.
-* **Known limits:** no factorial, percent or hyperbolic functions; no cursor positioning inside the expression; double precision only.
-* **Feedback plan:** GitHub Issues with a "calculation wrong" template requiring input, mode and expected value.
-* **Future enhancements:** cursor editing, history, factorial (n!), hyperbolic functions, nth root, variables and memory, fractions, copy/paste, installable PWA.
+- **Challenges faced:**
+  - Correct mathematical operator precedence and associativity, especially right-associative powers and unary minus.
+  - Floating-point errors in trigonometric calculations.
+  - Handling undefined mathematical values such as tan(90°), division by zero, and invalid logarithms.
+  - Managing ambiguous expressions such as `2e3` and implicit multiplication.
+  - Maintaining consistency between scientific function buttons, keyboard input, and backspace operations.
+  - Ensuring reliable performance during online examinations.
+  - Maintaining consistent calculation behavior across standalone, browser-based, and integrated versions.
+  - Handling browser compatibility differences and screen-size variations.
+  - Integrating the calculator into examination platforms without interrupting question navigation or answer progress.
+  - Managing browser restrictions such as disabled pop-ups, restricted keyboard shortcuts, and iframe limitations.
+  - Ensuring the browser-based and integrated versions continue working after the calculator has loaded, without external calculation services.
+
+- **How solved:**
+  - Implemented a recursive-descent parser with separate grammar levels for each operator precedence.
+  - Normalized values smaller than 1e-12 to zero and formatted results to 12 significant digits.
+  - Added explicit domain and denominator checks for undefined mathematical operations.
+  - Defined clear expression parsing rules for scientific notation and implicit multiplication.
+  - Implemented token-based editing so Backspace removes complete function names.
+  - Separated calculation logic from the user interface and added unit tests for reliability.
+  - Optimized expression evaluation for fast calculation responses.
+  - Used consistent mathematical rules and common test cases across all three deployment versions.
+  - Tested the standalone application on supported Windows and macOS systems.
+  - Tested browser-based functionality on supported browsers and screen sizes.
+  - Used approved examination-platform integration mechanisms and tested calculator interaction alongside examination questions.
+  - Validated keyboard input, focus handling, and calculator visibility in supported examination environments.
+
+- **Known limits:**
+  - IEEE-754 double precision limits numerical accuracy.
+  - No graph plotting, complex numbers, matrices, or equation solving.
+  - No cursor positioning inside the expression.
+  - No calculation history or advanced memory functions in Version 1.0.
+  - No hyperbolic functions in Version 1.0.
+  - Browser-based functionality depends on supported browsers and initial access to the website.
+  - Integrated functionality depends on examination-platform support for approved calculator integration.
+  - Some restricted examination environments may prevent external calculator windows or embedded components.
+  - Standalone desktop packaging and browser deployment require separate build and release processes.
+
+- **Feedback plan:**
+  - Collect feedback from students and examination users.
+  - Maintain a GitHub Issues section with a "Calculation Wrong" template requiring:
+    - Input expression.
+    - Degree/Radian mode.
+    - Expected result.
+    - Actual result.
+    - Deployment type (Standalone / Browser-Based / Integrated).
+    - Browser or operating system details, where applicable.
+    - Examination platform details, where applicable.
+    - Steps to reproduce the issue.
+  - Review reported issues and prioritize calculation accuracy, usability, compatibility, and performance improvements.
+  - Perform regression testing after every calculation-engine or interface update.
+  - Monitor browser compatibility and examination-platform integration issues.
+  - Collect feedback about calculator placement, visibility, and ease of use during examinations.
+
+- **Future enhancements:**
+  - Cursor-based expression editing.
+  - Calculation history.
+  - Factorial (n!) and percentage calculations.
+  - Hyperbolic functions.
+  - Nth root calculations.
+  - Variables and memory functions.
+  - Fraction support.
+  - Copy/paste functionality.
+  - Improved keyboard shortcuts.
+  - Additional scientific functions based on examination requirements.
+  - Support for more desktop operating systems.
+  - Improved browser compatibility and responsive layouts.
+  - Reusable integration components for additional examination platforms.
+  - Progressive Web App (PWA) support for improved browser-based access.
+  - Improved accessibility and keyboard navigation.
+  - Automated cross-platform testing for consistent calculation results.
