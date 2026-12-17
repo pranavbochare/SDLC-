@@ -1,7 +1,31 @@
 # Normal Calculator: Stage 8: Maintenance and Improvement (Challenges and Improvements)
 
-* **Challenges faced:** floating-point errors (0.1 + 0.2); different meaning of % with + and ×; handling every key order without crashing; long numbers overflowing the display.
-* **How solved:** rounding to 12 significant digits; operator-dependent % rule documented in FR-11; state-machine reducer with tests for odd sequences; dynamic font size and exponent form.
-* **Known issues / limits:** no repeat-equals (5 + 3 = = ), no history or memory.
-* **Feedback plan:** GitHub Issues template + short user form after release.
-* **Future enhancements:** history panel, memory keys (M+, M−, MR), repeat-equals, copy result, haptic feedback on mobile, installable PWA.
+- **Challenges Faced:**
+  - Floating-point precision errors (0.1 + 0.2).
+  - Different percentage calculations with addition, subtraction, multiplication, and division.
+  - Handling different sequences of button presses without crashing.
+  - Long numbers overflowing the display.
+  - Maintaining compatibility across Windows and macOS.
+
+- **How Solved:**
+  - Format results to a maximum of 12 significant digits.
+  - Implement operator-dependent percentage calculations as defined in FR-11.
+  - Use a state-based calculation engine with unit tests for unusual input sequences.
+  - Use dynamic font sizing and scientific notation for very large or small values.
+  - Build and test application packages on both Windows and macOS.
+
+- **Known Issues / Limits:**
+  - No repeat-equals functionality (e.g., `5 + 3 = =`).
+  - No calculation history.
+  - No memory functions.
+  - No scientific calculations.
+
+- **Feedback Plan:** Collect user feedback through GitHub Issues and a short feedback form after release.
+
+- **Future Enhancements:**
+  - Calculation history panel.
+  - Memory keys (M+, M−, MR).
+  - Repeat-equals functionality.
+  - Copy result to clipboard.
+  - Keyboard shortcut customization.
+  - Additional themes and UI customization.

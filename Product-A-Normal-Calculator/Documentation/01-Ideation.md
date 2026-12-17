@@ -1,9 +1,32 @@
 # Normal Calculator: Stage 1: Ideation
 
-* **Problem:** People need a quick, reliable way to do everyday arithmetic without installing an app or opening a heavy tool.
-* **Purpose:** Provide a simple, fast, easy-to-read calculator that gives correct answers and never crashes on bad input.
-* **Target users:** Students, shop owners, office staff, anyone on phone or laptop.
-* **Concept:** A browser-based calculator with a 4×5 keypad, a display with a small "expression" line, and keyboard support.
-* **In scope:** + − × ÷, Clear, Delete, Percentage, decimal, sign change, error messages.
-* **Out of scope:** Scientific functions, memory keys, history, unit conversion.
-* **Success criteria:** All arithmetic results correct to 12 significant digits; no crash for any key sequence; a first-time user can complete "12 + 8 = " without any help.
+- **Problem:** People need a quick and reliable way to perform everyday mathematical calculations without using complicated tools.
+- **Purpose:** Develop a simple, fast, and user-friendly standalone calculator that performs basic arithmetic operations accurately.
+- **Target Users:** Students, teachers, shop owners, office employees, and general users.
+- **Concept:** A standalone desktop calculator application with a 4×5 keypad, a display showing the current input and result, and keyboard support.
+- **In Scope:**
+  - Addition (+)
+  - Subtraction (−)
+  - Multiplication (×)
+  - Division (÷)
+  - Clear (C)
+  - Delete/Backspace (⌫)
+  - Percentage (%)
+  - Decimal number support
+  - Positive/negative sign change (+/−)
+  - Error handling for invalid calculations.
+  - Keyboard input support.
+- **Out of Scope:**
+  - Scientific calculations.
+  - Memory functions.
+  - Calculation history.
+  - Unit conversion.
+  - Currency conversion.
+  - Internet connectivity.
+- **Success Criteria:**
+  - All basic arithmetic operations produce correct results.
+  - Calculations support decimal numbers and negative values.
+  - Division by zero displays an appropriate error message.
+  - The application does not crash due to invalid input or key sequences.
+  - A first-time user can complete `12 + 8 =` without assistance.
+  - The application runs independently without an internet connection.

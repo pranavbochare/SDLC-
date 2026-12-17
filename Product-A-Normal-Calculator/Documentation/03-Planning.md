@@ -1,13 +1,20 @@
 # Normal Calculator: Stage 3: Planning
 
-* **Technology stack:** HTML (structure), CSS (layout using Grid, light/dark theme), JavaScript (a pure "reducer" engine + small UI script), Node.js for unit tests, Git/GitHub, GitHub Pages.
-* **Resources:** 1 developer, a laptop, VS Code, Chrome DevTools, GitHub account.
-* **Timeline (5 working days):**
+- **Technology Stack:**
+  - Python – Application logic and calculations.
+  - PySide6 (Qt) – Desktop GUI development.
+  - Python `unittest` – Unit testing.
+  - PyInstaller – Packaging for Windows (`.exe`) and macOS (`.app`).
+  - Git/GitHub – Version control and documentation.
 
-| Day | Stage | Milestone |
-|---|---|---|
-| 1 | Ideation + Requirements | M1: PRD approved |
-| 1-2 | Planning + UI/UX | M2: Wireframes approved |
-| 2-3 | Development | M3: All Must features working |
-| 4 | Testing | M4: All Must test cases pass |
-| 5 | Deployment + docs | M5: Live URL, documentation complete |
+- **Resources:** 1 developer, a laptop, Python, VS Code, PySide6, Git, GitHub account, and Windows/macOS testing environments.
+
+- **Timeline (5 Working Days):**
+
+| Day | Stage                      | Milestone                                                                   |
+| --- | -------------------------- | --------------------------------------------------------------------------- |
+| 1   | Ideation + Requirements    | M1: PRD approved                                                            |
+| 1–2 | Planning + UI/UX           | M2: Desktop calculator wireframe approved                                   |
+| 2–3 | Development                | M3: All Must-have features working                                          |
+| 4   | Testing                    | M4: All Must-have test cases pass                                           |
+| 5   | Deployment + Documentation | M5: Windows and macOS application packages prepared; documentation complete |
