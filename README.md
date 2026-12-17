@@ -12,7 +12,6 @@
 | B. Scientific Calculator | [Product-B-Scientific-Calculator](Product-B-Scientific-Calculator/) |
 | C. Digital Clock (Hardware) | [Product-C-Digital-Clock](Product-C-Digital-Clock/) |
 | D. Analog Clock (Hardware) | [Product-D-Analog-Clock](Product-D-Analog-Clock/) |
-| E. Smart Calculator | [Product-E-Smart-Calculator](Product-E-Smart-Calculator/) |
 
 ## Project Structure (Per Product)
 
@@ -46,7 +45,6 @@ Product-X/
 | Scientific Calculator | HTML5, CSS3, JavaScript |
 | Digital Clock (Hardware) | Arduino Nano, DS3231 RTC, 16×2 LCD, Embedded C/C++ |
 | Analog Clock (Hardware) | Quartz movement mechanism, clock dial, hands, battery |
-| Smart Calculator | HTML5, CSS3, JavaScript |
 
 ## Common Tools
 - Git and GitHub for version control.
